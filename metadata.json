@@ -1,0 +1,6 @@
+{
+  "name": "TaskSphere",
+  "description": "A modern, responsive to-do application with a dedicated Express backend for task persistence and management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
